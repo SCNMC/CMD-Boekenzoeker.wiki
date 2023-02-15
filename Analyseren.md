@@ -15,6 +15,7 @@ Should have
 Could have 
 - Extra functies 
 - Boeken verwijderen uit wishlist 
+- Loaders 
 
 Wont have 
 
