@@ -20,7 +20,7 @@ Could have
 Wont have 
 
 # Definitions of done
-
+- Stijlpagina
 - Huisstijl van de gemeente Amsterdam 
 - Substijl op basis van de doelgroep 
 - Het moet getest worden voor feedback 
