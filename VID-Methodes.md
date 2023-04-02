@@ -2,14 +2,36 @@
 
 ## One primary action per screen
 
-<img width="600" alt="Schermafbeelding 2023-04-02 om 22 06 33" src="https://user-images.githubusercontent.com/90189750/229376422-8c12b195-59cd-485f-8aee-991015a93813.png">
+<img width="700" alt="Schermafbeelding 2023-04-02 om 22 06 33" src="https://user-images.githubusercontent.com/90189750/229376422-8c12b195-59cd-485f-8aee-991015a93813.png">
+
+### Voorbeeld
+
+<img width="700" alt="Schermafbeelding 2023-04-02 om 23 44 00" src="https://user-images.githubusercontent.com/90189750/229380584-792565f5-9176-4fa2-bc78-e6a82d72c361.png">
+
+De one primary action is het aanklikken van een antwoord. Ik gebruik dit zodat de gebruiker weten wat het doel is van de interface. Met 2 primaire actions kan het verwarrend zijn wat er gedaan moet worden.
+
 
 ## Progessive disclosure
-<img width="600" alt="Schermafbeelding 2023-04-02 om 22 06 56" src="https://user-images.githubusercontent.com/90189750/229376438-5961315b-db90-44f5-88f3-f4bd4856c2ee.png">
+<img width="700" alt="Schermafbeelding 2023-04-02 om 22 06 56" src="https://user-images.githubusercontent.com/90189750/229376438-5961315b-db90-44f5-88f3-f4bd4856c2ee.png">
+
+### Voorbeeld 
+
+<img width="700" alt="Schermafbeelding 2023-04-02 om 23 46 09" src="https://user-images.githubusercontent.com/90189750/229380674-2941e821-ae5d-4f46-ac17-332dbb6bd713.png">
+
+De button voor de volgende vraag verschijnt pas wanneer de vraag beantwoord is. Hiermee verstop ik relevante info tot het pas nodig is.
+
 
 ## Keep users in control
 
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 08 22" src="https://user-images.githubusercontent.com/90189750/229376520-2f156ce8-da26-4d12-ad24-ecf1dad95bd2.png">\
+
+### Voorbeeld 
+
+<img width="700" alt="Schermafbeelding 2023-04-02 om 23 48 52" src="https://user-images.githubusercontent.com/90189750/229380773-ce973310-f7bd-43ab-a749-3e950b0a8c5e.png">
+
+Hier heb ik een wishlist button toegevoegd met een micro animatie dat de gebruiker laat weten dat het boek is toegevoegd aan de wishlist. De gebruiker weet hierdoor wat er gebeurt is en wat de volgende stap is na het toevoegen van een boek.
+
+
 
 ## Typografie
 
