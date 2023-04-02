@@ -59,4 +59,23 @@
 
 <img width="845" alt="Schermafbeelding 2023-04-02 om 23 14 03" src="https://user-images.githubusercontent.com/90189750/229379329-4e5e4d94-9661-495e-9a1f-32b440b709ba.png">
 
+# UI states
+
+## loading state
+<img width="700" alt="Schermafbeelding 2023-04-02 om 23 30 23" src="https://user-images.githubusercontent.com/90189750/229379977-b1e11183-8357-448b-8c3b-9d5c072114fa.png">
+
+
+
+## Empty state 
+
+<img width="700" alt="Schermafbeelding 2023-04-02 om 23 32 04" src="https://user-images.githubusercontent.com/90189750/229380040-4e7bb9a2-fbe9-452a-8b49-a18bf5824ced.png">
+
+
+## Error state input
+
+<img width="700" alt="Schermafbeelding 2023-04-02 om 23 31 24" src="https://user-images.githubusercontent.com/90189750/229380014-9e61a3df-766b-4fa4-8df0-df6bfb942aaa.png">
+
+
+
+
 
