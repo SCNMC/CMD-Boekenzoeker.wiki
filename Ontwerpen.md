@@ -51,3 +51,12 @@
 ## How to fix a bad user interface
 
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 26 23" src="https://user-images.githubusercontent.com/90189750/229377286-99104664-732d-4669-98db-10097cfd966f.png">
+
+# Huisstijl 
+<img width="1044" alt="Schermafbeelding 2023-04-02 om 23 12 54" src="https://user-images.githubusercontent.com/90189750/229379284-860345fd-71c8-4cf7-8efd-28d823216552.png">
+
+## Substijl van mijn laatste versie 
+
+<img width="845" alt="Schermafbeelding 2023-04-02 om 23 14 03" src="https://user-images.githubusercontent.com/90189750/229379329-4e5e4d94-9661-495e-9a1f-32b440b709ba.png">
+
+
