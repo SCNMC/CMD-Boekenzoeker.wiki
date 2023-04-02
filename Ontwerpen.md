@@ -1,1 +1,53 @@
-fewfewc
+# Sketchnotes
+
+## One primary action per screen
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 06 33" src="https://user-images.githubusercontent.com/90189750/229376422-8c12b195-59cd-485f-8aee-991015a93813.png">
+
+## Progessive disclosure
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 06 56" src="https://user-images.githubusercontent.com/90189750/229376438-5961315b-db90-44f5-88f3-f4bd4856c2ee.png">
+
+## Keep users in control
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 08 22" src="https://user-images.githubusercontent.com/90189750/229376520-2f156ce8-da26-4d12-ad24-ecf1dad95bd2.png">\
+
+## Typografie
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 08 55" src="https://user-images.githubusercontent.com/90189750/229376539-1fcfbeee-96cc-40eb-9397-619602b49c8c.png">
+
+## Strong visual hiërarchie
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 09 52" src="https://user-images.githubusercontent.com/90189750/229376580-d7d5cc8c-d43a-4a30-b640-5181de94edae.png">
+
+## Doelgericht vormgeven
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 10 36" src="https://user-images.githubusercontent.com/90189750/229376624-8cf94163-240a-4da5-b74c-e703ccbb68a0.png">
+
+## Design principles 
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 11 28" src="https://user-images.githubusercontent.com/90189750/229376670-3e6428d3-b869-473a-adab-ef5a90b97eee.png">
+
+## Appearance follows behaviour 
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 21 26" src="https://user-images.githubusercontent.com/90189750/229377087-5cd95296-fca8-44d1-b2c3-d23153954b5f.png">
+
+## 7 secrets for enhancing UX
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 22 27" src="https://user-images.githubusercontent.com/90189750/229377129-2bcc48c2-bd77-468f-ac46-0f240ac20483.png">
+
+## Sketching interfaces 
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 23 00" src="https://user-images.githubusercontent.com/90189750/229377155-1c7eb694-8009-4899-a623-8dafd126379a.png">
+
+## Geanimeerde interacties 
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 23 35" src="https://user-images.githubusercontent.com/90189750/229377178-cb9e4c20-8d7f-4ae0-85a9-0830087407a7.png">
+
+## Consistency matters 
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 24 12" src="https://user-images.githubusercontent.com/90189750/229377211-9ae663f8-96c6-41ba-ab67-8d7857b06ad6.png">
+
+
+## How to fix a bad user interface
+
+<img width="600" alt="Schermafbeelding 2023-04-02 om 22 26 23" src="https://user-images.githubusercontent.com/90189750/229377286-99104664-732d-4669-98db-10097cfd966f.png">
