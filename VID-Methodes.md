@@ -98,6 +98,17 @@ Ik heb dit toegepast door elk element dezelfde functie te geven. De button die n
 
 <img width="845" alt="Schermafbeelding 2023-04-02 om 23 14 03" src="https://user-images.githubusercontent.com/90189750/229379329-4e5e4d94-9661-495e-9a1f-32b440b709ba.png">
 
+Dit is mijn laatste versie met de huisstijl van de opdrachtgever maar hierin heb ik een substijl ontwikkelt dat aansluit op de doelgroep. 
+
+Kleurgebruik: 
+
+- Blauw is een primary kleur dat de gemeente Amsterdam gebruik. 
+- Oranje is een supplement kleur 
+- Groen is een supplement kleur 
+- Paars is een supplement kleur 
+
+Alle kleuren die hier gebruikt worden, worden ook gebruikt door de gemeente Amsterdam. Ik heb geprobeerd het kleurrijk te maken zodat het aantrekkelijk eruit ziet voor middelbare scholieren. Daarnaast heb ik een soort puzzel gemaakt met vormen om het wat speels te houden.
+
 # UI states
 
 ## loading state
