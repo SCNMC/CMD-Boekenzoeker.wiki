@@ -1,6 +1,8 @@
-# Sketchnotes
+# VID
 
-## One primary action per screen
+# One primary action per screen
+
+## sketchnote
 
 <img width="700" alt="Schermafbeelding 2023-04-02 om 22 06 33" src="https://user-images.githubusercontent.com/90189750/229376422-8c12b195-59cd-485f-8aee-991015a93813.png">
 
@@ -11,7 +13,9 @@
 De one primary action is het aanklikken van een antwoord. Ik gebruik dit zodat de gebruiker weten wat het doel is van de interface. Met 2 primaire actions kan het verwarrend zijn wat er gedaan moet worden.
 
 
-## Progessive disclosure
+# Progessive disclosure
+
+## sketchnote
 <img width="700" alt="Schermafbeelding 2023-04-02 om 22 06 56" src="https://user-images.githubusercontent.com/90189750/229376438-5961315b-db90-44f5-88f3-f4bd4856c2ee.png">
 
 ### Voorbeeld 
@@ -21,7 +25,9 @@ De one primary action is het aanklikken van een antwoord. Ik gebruik dit zodat d
 De button voor de volgende vraag verschijnt pas wanneer de vraag beantwoord is. Hiermee verstop ik relevante info tot het pas nodig is.
 
 
-## Keep users in control
+# Keep users in control
+
+## sketchnote
 
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 08 22" src="https://user-images.githubusercontent.com/90189750/229376520-2f156ce8-da26-4d12-ad24-ecf1dad95bd2.png">\
 
@@ -33,45 +39,56 @@ Hier heb ik een wishlist button toegevoegd met een micro animatie dat de gebruik
 
 
 
-## Typografie
+# Typografie
 
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 08 55" src="https://user-images.githubusercontent.com/90189750/229376539-1fcfbeee-96cc-40eb-9397-619602b49c8c.png">
 
-## Strong visual hiërarchie
+# Strong visual hiërarchie
 
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 09 52" src="https://user-images.githubusercontent.com/90189750/229376580-d7d5cc8c-d43a-4a30-b640-5181de94edae.png">
 
-## Doelgericht vormgeven
-
+# Doelgericht vormgeven
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 10 36" src="https://user-images.githubusercontent.com/90189750/229376624-8cf94163-240a-4da5-b74c-e703ccbb68a0.png">
 
-## Design principles 
-
+# Design principles 
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 11 28" src="https://user-images.githubusercontent.com/90189750/229376670-3e6428d3-b869-473a-adab-ef5a90b97eee.png">
 
-## Appearance follows behaviour 
-
+# Appearance follows behaviour 
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 21 26" src="https://user-images.githubusercontent.com/90189750/229377087-5cd95296-fca8-44d1-b2c3-d23153954b5f.png">
 
-## 7 secrets for enhancing UX
-
+# 7 secrets for enhancing UX
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 22 27" src="https://user-images.githubusercontent.com/90189750/229377129-2bcc48c2-bd77-468f-ac46-0f240ac20483.png">
 
-## Sketching interfaces 
-
+# Sketching interfaces 
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 23 00" src="https://user-images.githubusercontent.com/90189750/229377155-1c7eb694-8009-4899-a623-8dafd126379a.png">
 
-## Geanimeerde interacties 
-
+# Geanimeerde interacties 
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 23 35" src="https://user-images.githubusercontent.com/90189750/229377178-cb9e4c20-8d7f-4ae0-85a9-0830087407a7.png">
 
-## Consistency matters 
-
+# Consistency matters 
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 24 12" src="https://user-images.githubusercontent.com/90189750/229377211-9ae663f8-96c6-41ba-ab67-8d7857b06ad6.png">
 
+## Voorbeeld 
 
-## How to fix a bad user interface
+<img width="700" alt="Schermafbeelding 2023-04-03 om 00 01 14" src="https://user-images.githubusercontent.com/90189750/229381258-46c0423d-ef1c-4b9b-a82a-9e4c6d94808d.png">
 
+<img width="700" alt="Schermafbeelding 2023-04-03 om 00 01 37" src="https://user-images.githubusercontent.com/90189750/229381276-3683b45f-ee1b-48fc-bf4f-8483deaeb2b5.png">
+
+Ik heb dit toegepast door elk element dezelfde functie te geven. De button die naar links wijst zal altijd een vraag terug gaan en de button die rechts wijst een vraag vooruit. In het design zal je geen ander element terug vinden die ditzelfde doet. 
+
+
+
+
+# How to fix a bad user interface
+## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 26 23" src="https://user-images.githubusercontent.com/90189750/229377286-99104664-732d-4669-98db-10097cfd966f.png">
 
 # Huisstijl 
