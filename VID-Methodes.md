@@ -82,6 +82,9 @@ Ik heb hier de button een andere kleur gegeven dan de ander elementen. Ik heb de
 
 ## Voorbeeld
 
+<img width="700" alt="Schermafbeelding 2023-04-08 om 19 54 13" src="https://user-images.githubusercontent.com/90189750/230735980-7aa260e4-70fb-42e2-8982-1cde8363b16a.png">
+
+
 <img width="700" alt="Schermafbeelding 2023-04-02 om 23 48 52" src="https://user-images.githubusercontent.com/90189750/229380773-ce973310-f7bd-43ab-a749-3e950b0a8c5e.png">
 
 # Consistency matters 
