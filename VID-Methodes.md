@@ -60,6 +60,14 @@ Hier heb ik een wishlist button toegevoegd met een micro animatie dat de gebruik
 ## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 21 26" src="https://user-images.githubusercontent.com/90189750/229377087-5cd95296-fca8-44d1-b2c3-d23153954b5f.png">
 
+## Voorbeeld 
+
+<img width="600" alt="Schermafbeelding 2023-04-08 om 17 19 57" src="https://user-images.githubusercontent.com/90189750/230729229-222e5207-1edf-4317-b592-6567075f9dc3.png">
+
+Ik heb hier de button een andere kleur gegeven dan de ander elementen. Ik heb de button een diepte gegeven door een box shadow toe te voegen, hiermee weet de gebruiker dat het "klikbaar" is. Verder staat er een duidelijke feed forward namelijk "start".
+
+
+
 # 7 secrets for enhancing UX
 ## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 22 27" src="https://user-images.githubusercontent.com/90189750/229377129-2bcc48c2-bd77-468f-ac46-0f240ac20483.png">
