@@ -80,6 +80,10 @@ Ik heb hier de button een andere kleur gegeven dan de ander elementen. Ik heb de
 ## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 23 35" src="https://user-images.githubusercontent.com/90189750/229377178-cb9e4c20-8d7f-4ae0-85a9-0830087407a7.png">
 
+## Voorbeeld
+
+<img width="700" alt="Schermafbeelding 2023-04-02 om 23 48 52" src="https://user-images.githubusercontent.com/90189750/229380773-ce973310-f7bd-43ab-a749-3e950b0a8c5e.png">
+
 # Consistency matters 
 ## sketchnote
 <img width="600" alt="Schermafbeelding 2023-04-02 om 22 24 12" src="https://user-images.githubusercontent.com/90189750/229377211-9ae663f8-96c6-41ba-ab67-8d7857b06ad6.png">
